@@ -1,0 +1,3 @@
+arm,obesity,overweight_plus,central_obesity,elevated_bp,prediabetes,diabetes_a1c,high_ldl,low_hdl,hypertension_dx,diabetes_dx,smoker,mean_n_risk
+Intervention,43.4,77.1,52.4,33,6.1,3.7,36.5,23.3,16,4.3,5,1.1666666666666667
+Control,41.2,72.5,46,29.6,7.5,2.4,41.1,21.2,13.9,3.6,7.9,1.023102310231023

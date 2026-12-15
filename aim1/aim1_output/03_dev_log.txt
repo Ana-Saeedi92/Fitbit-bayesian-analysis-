@@ -1,0 +1,97 @@
+Mode: dev | rows: 6123 | persons: 120 
+
+Parameters to be estimated and their priors:
+# A tibble: 21 x 4
+   prior                  class     coef  group                 
+   <chr>                  <chr>     <chr> <chr>                 
+ 1 "student_t(3, 0, 2.5)" Intercept ""    ""                    
+ 2 ""                     Intercept ""    "eating_habits"       
+ 3 ""                     Intercept ""    "eating_habits_drinks"
+ 4 ""                     Intercept ""    "eating_habits_fruits"
+ 5 ""                     Intercept ""    "eating_habits_grains"
+ 6 ""                     Intercept ""    "exercise_days"       
+ 7 ""                     Intercept ""    "exercise_intensity"  
+ 8 ""                     Intercept ""    "mindful_resilience"  
+ 9 ""                     Intercept ""    "mindful_skills"      
+10 ""                     Intercept ""    "physical_activity"   
+# i 11 more rows
+Compiling Stan program...
+Start sampling
+
+SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
+Chain 1: 
+Chain 1: Gradient evaluation took 0.00641 seconds
+Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 64.1 seconds.
+Chain 1: Adjust your expectations accordingly!
+Chain 1: 
+Chain 1: 
+
+SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
+Chain 2: 
+Chain 2: Gradient evaluation took 0.005586 seconds
+Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 55.86 seconds.
+Chain 2: Adjust your expectations accordingly!
+Chain 2: 
+Chain 2: 
+Chain 1: Iteration:   1 / 600 [  0%]  (Warmup)
+Chain 2: Iteration:   1 / 600 [  0%]  (Warmup)
+Chain 2: Iteration:  60 / 600 [ 10%]  (Warmup)
+Chain 2: Iteration: 120 / 600 [ 20%]  (Warmup)
+Chain 1: Iteration:  60 / 600 [ 10%]  (Warmup)
+Chain 2: Iteration: 180 / 600 [ 30%]  (Warmup)
+Chain 2: Iteration: 240 / 600 [ 40%]  (Warmup)
+Chain 1: Iteration: 120 / 600 [ 20%]  (Warmup)
+Chain 2: Iteration: 300 / 600 [ 50%]  (Warmup)
+Chain 2: Iteration: 301 / 600 [ 50%]  (Sampling)
+Chain 1: Iteration: 180 / 600 [ 30%]  (Warmup)
+Chain 2: Iteration: 360 / 600 [ 60%]  (Sampling)
+Chain 2: Iteration: 420 / 600 [ 70%]  (Sampling)
+Chain 1: Iteration: 240 / 600 [ 40%]  (Warmup)
+Chain 2: Iteration: 480 / 600 [ 80%]  (Sampling)
+Chain 2: Iteration: 540 / 600 [ 90%]  (Sampling)
+Chain 1: Iteration: 300 / 600 [ 50%]  (Warmup)
+Chain 1: Iteration: 301 / 600 [ 50%]  (Sampling)
+Chain 2: Iteration: 600 / 600 [100%]  (Sampling)
+Chain 2: 
+Chain 2:  Elapsed Time: 177.212 seconds (Warm-up)
+Chain 2:                56.806 seconds (Sampling)
+Chain 2:                234.018 seconds (Total)
+Chain 2: 
+Chain 1: Iteration: 360 / 600 [ 60%]  (Sampling)
+Chain 1: Iteration: 420 / 600 [ 70%]  (Sampling)
+Chain 1: Iteration: 480 / 600 [ 80%]  (Sampling)
+Chain 1: Iteration: 540 / 600 [ 90%]  (Sampling)
+Chain 1: Iteration: 600 / 600 [100%]  (Sampling)
+Chain 1: 
+Chain 1:  Elapsed Time: 233.192 seconds (Warm-up)
+Chain 1:                112.964 seconds (Sampling)
+Chain 1:                346.156 seconds (Total)
+Chain 1: 
+Warning messages:
+1: Bulk Effective Samples Size (ESS) is too low, indicating posterior means and medians may be unreliable.
+Running the chains for more iterations may help. See
+https://mc-stan.org/misc/warnings.html#bulk-ess 
+2: Tail Effective Samples Size (ESS) is too low, indicating posterior variances and tail quantiles may be unreliable.
+Running the chains for more iterations may help. See
+https://mc-stan.org/misc/warnings.html#tail-ess 
+
+Sampling time: 7.6 mins 
+There were 11 warnings (use warnings() to see them)
+
+Diagnostics (want Rhat < 1.01, ESS > 400, 0 divergences):
+# A tibble: 1 x 4
+  max_rhat min_ess_bulk divergences max_treedepth_hits
+     <dbl>        <dbl>       <dbl>              <int>
+1     1.04         54.5           0                  0
+(dev mode: short chains, so ESS/Rhat warnings are expected)
+
+(a) Global treatment effect (odds ratio), by month:
+# A tibble: 4 x 6
+  quantity      OR    lo    hi P_OR_gt_1 P_OR_gt_1.2
+  <chr>      <dbl> <dbl> <dbl>     <dbl>       <dbl>
+1 Global m3   1.42 0.873  2.24     0.922       0.745
+2 Global m6   1.08 0.670  1.86     0.613       0.312
+3 Global m9   1.40 0.904  2.35     0.908       0.713
+4 Global m12  1.53 0.952  2.51     0.958       0.837
+Error: Cannot find function 'sd_domain__trt'.
+Execution halted

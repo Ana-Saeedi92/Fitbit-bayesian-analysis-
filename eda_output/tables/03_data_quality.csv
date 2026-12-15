@@ -1,0 +1,10 @@
+check,value
+duplicate_subject_baseline,0
+duplicate_employee_id_risk,1
+age_zero_or_missing_randomised,0
+age_zero_consented_not_randomised,2
+randomised_missing_baseline_survey,1
+withdrawn_by_arm,Intervention 3; Control 5
+weight_change_gt_20pct,8
+height_change_gt_2in,10
+waist_change_gt_6in,16

@@ -1,0 +1,10 @@
+# Unpublished manuscript drafts (kept locally, not published)
+aim1/*.docx
+
+# Secrets, environment and R session files
+.env
+*.env
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/

@@ -1,0 +1,345 @@
+
+==============================================================================
+0. Inventory of all files
+==============================================================================
+# A tibble: 4 x 3
+  file             rows  cols
+  <chr>           <int> <int>
+1 fitbit (REDCap)  3423   145
+2 fhs_risk          603    37
+3 aim1_long_clean  2698     9
+4 data_dictionary   137    41
+Dictionary describes dataset: FITBIT_RISK_SCORES with NOBS = 604 and 137 variables
+Variables in the dictionary but in none of the supplied files ( 99 ):
+ a1c_12_z, a1c_bl_z, a1c_risk_12, a1c_risk_bl, ascvd_score_12, ascvd_score_bl, ascvd_score_diff, bmi_12_z, bmi_bl_z, bp_risk_12, bp_risk_bl, dia_12_z, dia_bl_z, eating_habits_confidence_0, eating_habits_confidence_12, eating_habits_motivation_0, eating_habits_motivation_12, fhs_cvdrisk_12, fhs_cvdrisk_bl, fhs_cvdrisk_diff, final_survey, hdl_12_z, hdl_bl_z, hdl_risk_12, hdl_risk_bl, height_12_z, height_bl_z, height_cm_12, height_cm_bl, improve_health_confidence_0, improve_health_confidence_12, improve_health_motivation_0, improve_health_motivation_12, ldl_12_z, ldl_bl_z, ldl_risk_12, ldl_risk_bl, m_a1c, m_bmi, m_dia, m_hdl, m_height, m_ldl, m_sys, m_tc, m_waist, m_weight, mindfulness_confidence_0, mindfulness_confidence_12, mindfulness_motivation_0, mindfulness_motivation_12, num_risk_12, num_risk_bl, physical_activity_confidence_0, physical_activity_confidence_12, physical_activity_motivation_0, physical_activity_motivation_12, sd_a1c, sd_bmi, sd_dia, sd_hdl, sd_height, sd_ldl, sd_sys, sd_tc, sd_waist, sd_weight, sleep_habits_confidence_0, sleep_habits_confidence_12, sleep_habits_motivation_0, sleep_habits_motivation_12, start_survey, sys_12_z, sys_bl_z, tc_12_z, tc_bl_z, tc_risk_12, tc_risk_bl, waist_12_z, waist_bl_z, waist_cm_12, waist_cm_bl, waist_risk_12, waist_risk_bl, weight_12_z, weight_bl_z, weight_kg_12, weight_kg_bl, z_a1c_diff, z_bmi_diff, z_dia_diff, z_hdl_diff, z_ldl_diff, z_score_12, z_score_bl, z_score_diff, z_sys_diff, z_tc_diff, z_waist_diff 
+
+==============================================================================
+1. Cross-file integrity
+==============================================================================
+aim1_long_clean rows matched to REDCap: 2698 of 2698 | PA item disagreements: 0 | exercise_days: 0 | intensity: 0 
+Risk vs REDCap: arm mismatches 0 | age mismatches 0 | gender mismatches 0 
+Duplicate employee_id in risk file: 1 
+smoke_bl (risk) vs survey smoking>0 agreement:
+    survey_any
+risk FALSE TRUE <NA>
+   0   563    0    1
+   1     0   39    0
+Unit check, month-12 anthropometrics (should be lb/in):
+# A tibble: 1 x 6
+  weight_bl weight_12 height_bl height_12 waist_bl waist_12
+      <dbl>     <dbl>     <dbl>     <dbl>    <dbl>    <dbl>
+1       174       175        65        65       36       36
+Survey completion flags at follow-up (survey_complete: 2=complete, 0=incomplete):
+    
+       0   2
+  0    5 598
+  3    6 551
+  6   15 509
+  9    6 489
+  12   9 510
+
+==============================================================================
+2. Participant flow, retention and timing
+==============================================================================
+# A tibble: 8 x 2
+  step                         n
+  <chr>                    <int>
+1 Baseline records          1328
+2 Insurance eligible (=1)   1264
+3 Consented (=1)             977
+4 Eligibility=1              869
+5 Attended entry screening   594
+6 Randomised                 603
+7 Attended exit screening    485
+8 Withdrawn                    8
+# A tibble: 8 x 6
+# Groups:   month [4]
+  month arm              n median_days   p10   p90
+  <dbl> <fct>        <dbl>       <dbl> <dbl> <dbl>
+1     3 Intervention   272         114   105   121
+2     3 Control        279         115   105   120
+3     6 Intervention   241         206   196   214
+4     6 Control        268         205   195   211
+5     9 Intervention   236         295   285   303
+6     9 Control        253         295   286   302
+7    12 Intervention   245         355   352   372
+8    12 Control        265         353   352   363
+# A tibble: 5 x 3
+  month Intervention Control
+  <dbl>        <dbl>   <dbl>
+1     0        100      99.7
+2     3         91      92.1
+3     6         82      89.4
+4     9         79.3    83.5
+5    12         82.7    87.5
+
+==============================================================================
+3. Survey item catalogue
+==============================================================================
+# A tibble: 28 x 8
+# Groups:   var [28]
+   var                          kind     levels      bl_top bl_bottom m12_top bl_sd m12_sd
+   <chr>                        <chr>    <chr>        <dbl>     <dbl>   <dbl> <dbl>  <dbl>
+ 1 physical_activity_motivation attitude 1,2,3,4,5     85.4       0.3    48.7  0.46   0.94
+ 2 improve_health_motivation    attitude 1,2,3,4,5     80.7       0.5    51.1  0.53   0.84
+ 3 eating_habits_motivation     attitude 1,2,3,4,5     78.4       0.3    48.9  0.5    0.85
+ 4 physical_activity_confidence attitude 1,2,3,4,5     70.3       0.2    42.3  0.58   0.97
+ 5 sleep_habits_motivation      attitude 1,2,3,4,5     69.4       0.2    34.5  0.64   0.93
+ 6 mindfulness_motivation       attitude 1,2,3,4,5     68.6       0.3    33.9  0.6    0.97
+ 7 improve_health_confidence    attitude 1,2,3,4,5     64.6       0.3    42.1  0.65   0.87
+ 8 eating_habits_confidence     attitude 1,2,3,4,5     63.3       0.2    40.9  0.64   0.92
+ 9 mindfulness_confidence       attitude 1,2,3,4,5     60.1       0.2    28.1  0.68   0.98
+10 sleep_habits_confidence      attitude 1,2,3,4,5     51.3       0      25    0.75   1   
+11 mindful_resilience           behavior 1,2,3,4       23.6       0.7    24.6  0.61   0.67
+12 exercise_intensity           behavior 1,2,3         22.6      38.5    25.7  0.77   0.75
+13 eating_habits_drinks         behavior 0,1,2         19.3      52.2    11.5  0.78   0.69
+14 sleep_wake                   behavior 1,2,3,4,5     17.6      11      15.4  1.26   1.32
+15 exercise_days                behavior 0,1,2,3       13.3      15.5    17.9  0.9    0.88
+16 eating_habits_grains         behavior 0,1,2,3       13        10.3    14.8  0.85   0.85
+17 overall                      status   1,2,3,4       12.5       1.8    15.4  0.6    0.54
+18 sleep_enough                 behavior 1,2,3,4,5     10.6       5.8    11.9  1.11   1.15
+19 sleep_rested                 behavior 1,2,3,4,5      9.6       5      11.3  1.07   1.06
+20 physical_activity            behavior 1,2,3,4        8.1      14.1    11.3  0.83   0.8 
+21 mindful_skills               behavior 1,2,3,4        6.3       5.5    12.1  0.69   0.73
+22 sleep_habits                 behavior 1,2,3,4        5.6      10.1    11.1  0.75   0.74
+23 eating_habits                behavior 1,2,3,4        5.5       5.1     9.6  0.68   0.65
+24 eating_habits_fruits         behavior 0,1,2,3,4,5    5.5       2.2    12.7  1.18   1.26
+25 sleep_quality                behavior 1,2,3,4        4.8       9.5     6.8  0.73   0.74
+26 smoking                      behavior 0,1,2,3        2.7      93.5     2.3  0.54   0.51
+27 week_drinks                  behavior 0,1,2,3        2.7      51.8     2.7  0.76   0.76
+28 stress_level                 status   1,2,3,4,5      1.3       4.5     3.1  0.8    0.91
+
+==============================================================================
+4. Effect screen: ordinal OR by item and wave (baseline-adjusted)
+==============================================================================
+Month-12 effects (OR>1 favours intervention; stress_level direction unconfirmed):
+# A tibble: 28 x 9
+   domain    var                          kind         n    OR    lo    hi     p q_fdr
+   <chr>     <chr>                        <chr>    <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>
+ 1 Activity  physical_activity_confidence attitude   513 1.69  1.22   2.34 0.002 0.063
+ 2 Diet      eating_habits_motivation     attitude   513 1.62  1.16   2.27 0.004 0.088
+ 3 Activity  physical_activity            behavior   513 1.65  1.17   2.32 0.004 0.088
+ 4 Sleep     sleep_habits_motivation      attitude   513 1.54  1.11   2.12 0.009 0.088
+ 5 Activity  physical_activity_motivation attitude   513 1.52  1.10   2.12 0.012 0.105
+ 6 Diet      eating_habits_confidence     attitude   513 1.50  1.08   2.08 0.016 0.123
+ 7 Substance week_drinks                  behavior   513 1.59  1.05   2.40 0.028 0.154
+ 8 Sleep     sleep_habits_confidence      attitude   513 1.42  1.03   1.95 0.032 0.154
+ 9 Mind      mindful_skills               behavior   513 1.45  1.03   2.05 0.033 0.154
+10 General   improve_health_confidence    attitude   513 1.43  1.03   1.99 0.034 0.154
+11 Mind      mindfulness_confidence       attitude   513 1.37  0.993  1.88 0.056 0.212
+12 Activity  exercise_days                behavior   512 1.38  0.99   1.92 0.058 0.212
+13 Sleep     sleep_rested                 behavior   513 1.38  0.983  1.95 0.063 0.22 
+14 General   improve_health_motivation    attitude   513 1.33  0.95   1.86 0.097 0.264
+15 Diet      eating_habits_fruits         behavior   513 1.31  0.95   1.81 0.099 0.264
+16 Mind      mindfulness_motivation       attitude   513 1.31  0.949  1.8  0.101 0.264
+17 Sleep     sleep_habits                 behavior   513 1.33  0.943  1.86 0.105 0.267
+18 Diet      eating_habits                behavior   513 1.31  0.903  1.89 0.156 0.349
+19 Activity  exercise_intensity           behavior   513 1.27  0.892  1.81 0.184 0.374
+20 Sleep     sleep_enough                 behavior   513 1.24  0.895  1.73 0.194 0.382
+21 General   overall                      status     513 1.26  0.838  1.91 0.264 0.477
+22 Sleep     sleep_quality                behavior   513 1.13  0.8    1.59 0.493 0.681
+23 Mind      mindful_resilience           behavior   513 1.09  0.763  1.55 0.643 0.821
+24 Mind      stress_level                 status     513 1.07  0.771  1.49 0.683 0.821
+25 Diet      eating_habits_grains         behavior   512 1.07  0.766  1.48 0.704 0.821
+26 Sleep     sleep_wake                   behavior   512 1.06  0.769  1.45 0.74  0.821
+27 Diet      eating_habits_drinks         behavior   513 1.07  0.717  1.59 0.747 0.821
+28 Substance smoking                      behavior   513 0.891 0.324  2.45 0.824 0.874
+
+Items with FDR q<0.05 at any wave:
+# A tibble: 1 x 5
+  var                          month    OR     p q_fdr
+  <chr>                        <dbl> <dbl> <dbl> <dbl>
+1 physical_activity_motivation     3  1.82     0 0.035
+# A tibble: 12 x 4
+   tool                  month pct_I pct_C
+   <chr>                 <dbl> <dbl> <dbl>
+ 1 device_activity_yn        3  94.1  40.1
+ 2 device_activity_yn       12  83.5  37  
+ 3 device_exercise_yn        3  20.1  21.5
+ 4 device_exercise_yn       12  21.9  20.4
+ 5 device_mindfulness_yn     3  24.6   9.7
+ 6 device_mindfulness_yn    12  21    10.6
+ 7 device_sleep_yn           3  48.7  14.3
+ 8 device_sleep_yn          12  41.1  12.8
+ 9 eating_plan_yn            3  25.3  22.6
+10 eating_plan_yn           12  20.6  20  
+11 nutrition_app_yn          3  31.9  22.6
+12 nutrition_app_yn         12  19.8  17.7
+
+==============================================================================
+5. Biomarkers
+==============================================================================
+ANCOVA (raw units; weight & waist in lb / in):
+# A tibble: 10 x 6
+   marker     n   diff     lo    hi     p
+   <chr>  <dbl>  <dbl>  <dbl> <dbl> <dbl>
+ 1 weight   470 -0.943 -3.34  1.46  0.44 
+ 2 bmi      469  0.06  -0.373 0.492 0.787
+ 3 waist    459 -0.406 -1.01  0.2   0.188
+ 4 sys      469  0.347 -1.36  2.05  0.689
+ 5 dia      469  0.052 -1.19  1.30  0.934
+ 6 tc       467 -0.292 -4.79  4.21  0.899
+ 7 ldl      469  0.77  -3.07  4.61  0.693
+ 8 hdl      469 -0.664 -2.14  0.808 0.376
+ 9 tc_hdl   469  0.036 -0.074 0.147 0.516
+10 a1c      470 -0.043 -0.094 0.008 0.095
+# A tibble: 2 x 7
+  arm              n loss3 loss5 gain3 waist_loss5cm median_wt_pct
+  <fct>        <dbl> <dbl> <dbl> <dbl>         <dbl>         <dbl>
+1 Intervention   227 0.247 0.181 0.295         0.414         0    
+2 Control        243 0.173 0.115 0.276         0.351         0.735
+  loss3          adjusted OR = 1.51 (p=0.076)
+  loss5          adjusted OR = 1.63 (p=0.072)
+  gain3          adjusted OR = 1.10 (p=0.637)
+  waist_loss5cm  adjusted OR = 1.33 (p=0.142)
+
+Quantile treatment effects on % weight change and waist change (cm):
+Warning messages:
+1: In rq.fit.br(x, y, tau = tau, ...) : Solution may be nonunique
+2: In rq.fit.br(x, y, tau = tau, ...) : Solution may be nonunique
+3: In rq.fit.br(x, y, tau = tau, ...) : Solution may be nonunique
+4: In rq.fit.br(x, y, tau = tau, ...) : Solution may be nonunique
+5: In rq.fit.br(x, y, tau = tau, ...) : Solution may be nonunique
+# A tibble: 10 x 4
+   outcome        tau effect    se
+   <chr>        <dbl>  <dbl> <dbl>
+ 1 wt_pct        0.1  -2.25  1.04 
+ 2 wt_pct        0.25 -0.831 0.695
+ 3 wt_pct        0.5  -0.735 0.546
+ 4 wt_pct        0.75  0.23  0.502
+ 5 wt_pct        0.9  -0.433 0.858
+ 6 waist_chg_cm  0.1   0     1.55 
+ 7 waist_chg_cm  0.25 -2.54  1.20 
+ 8 waist_chg_cm  0.5  -2.54  1    
+ 9 waist_chg_cm  0.75 -2.54  1.68 
+10 waist_chg_cm  0.9  -2.54  1.87 
+
+BP category transitions:
+              
+arm            elevated -> elevated elevated -> normal normal -> elevated normal -> normal
+  Intervention                   35                 34                 32              126
+  Control                        30                 40                 38              134
+A1c category transitions:
+              
+arm            diab -> diab diab -> normal normal -> normal normal -> prediab prediab -> diab prediab -> normal prediab -> prediab
+  Intervention            7              1              190                14               2                 1                 12
+  Control                 7              0              200                15               6                 3                 11
+# A tibble: 2 x 9
+  arm          hyperten_bl hyperten_12 diabetes_bl diabetes_12 smoke_bl smoke_12 heart_bl heart_12
+  <fct>              <dbl>       <dbl>       <dbl>       <dbl>    <dbl>    <dbl>    <dbl>    <dbl>
+1 Intervention        16          17.1         4.3         4.8      5        4.8      1.7      1.2
+2 Control             13.9        13.4         3.6         3.7      7.9      6.7      1        1.5
+
+==============================================================================
+6. Heterogeneity screen
+==============================================================================
+Behaviour composite (months 3-12, SD units) and % weight change, by modifier:
+# A tibble: 19 x 10
+   modifier         prevalence behav_eff_0 behav_eff_1 behav_p_int wt_eff_0 wt_eff_1 wt_p_int behav_q  wt_q
+   <chr>                 <dbl>       <dbl>       <dbl>       <dbl>    <dbl>    <dbl>    <dbl>   <dbl> <dbl>
+ 1 any_condition         0.549       0.003       0.106       0.039    0.179   -1.48     0.219   0.428 0.83 
+ 2 high_stress           0.229       0.034       0.144       0.061   -0.486   -1.75     0.437   0.428 0.83 
+ 3 poor_sleep            0.513       0.013       0.103       0.068   -0.757   -0.74     0.99    0.428 0.99 
+ 4 fair_poor_health      0.184       0.041       0.143       0.113   -0.179   -3.32     0.076   0.539 0.83 
+ 5 age_ge45              0.561       0.093       0.035       0.244   -0.888   -0.689    0.883   0.843 0.987
+ 6 prediab_plus          0.098       0.054       0.137       0.334   -0.584   -2.06     0.499   0.843 0.862
+ 7 obese                 0.423       0.081       0.036       0.376   -1.46     0.232    0.21    0.843 0.83 
+ 8 hypertension_dx       0.149       0.05        0.11        0.393   -0.522   -2.06     0.419   0.843 0.83 
+ 9 white                 0.847       0.11        0.05        0.399   -1.07    -0.668    0.829   0.843 0.985
+10 hispanic              0.07        0.065      -0.013       0.447   -1.12     1.63     0.348   0.848 0.83 
+11 wearable_bl           0.294       0.048       0.084       0.495   -1.19     0.307    0.312   0.856 0.83 
+12 low_activity          0.527       0.074       0.046       0.582   -0.559   -0.879    0.813   0.873 0.985
+13 any_app_bl            0.349       0.05        0.075       0.627   -0.207   -1.71     0.281   0.873 0.83 
+14 top_motivation        0.807       0.083       0.053       0.643   -0.257   -0.865    0.72    0.873 0.985
+15 hours_ge40            0.582       0.048       0.066       0.721   -0.421   -0.994    0.676   0.913 0.985
+16 female                0.803       0.065       0.056       0.881   -0.426   -0.804    0.819   0.936 0.985
+17 low_composite         0.5         0.059       0.052       0.886   -0.715   -0.82     0.938   0.936 0.99 
+18 elevated_bp           0.313       0.059       0.067       0.887   -0.335   -1.65     0.373   0.936 0.83 
+19 nonday_shift          0.151       0.048       0.047       0.988   -0.328   -2.53     0.315   0.988 0.83 
+
+==============================================================================
+7. Who is missing at month 12?
+==============================================================================
+
+ miss_survey 
+# A tibble: 10 x 3
+   term               estimate p.value
+   <chr>                 <dbl>   <dbl>
+ 1 (Intercept)           0.105   0.022
+ 2 trt                   1.73    0.03 
+ 3 scale(age)            0.885   0.344
+ 4 female                0.719   0.26 
+ 5 stress_level          1.38    0.048
+ 6 overall               0.668   0.094
+ 7 physical_activity     1.25    0.219
+ 8 device_activity_yn    0.755   0.327
+ 9 nonday                1.7     0.107
+10 scale(bmi_bl)         1.10    0.472
+
+ miss_bio 
+# A tibble: 10 x 3
+   term               estimate p.value
+   <chr>                 <dbl>   <dbl>
+ 1 (Intercept)           0.21    0.067
+ 2 trt                   1.50    0.056
+ 3 scale(age)            0.855   0.151
+ 4 female                1.32    0.336
+ 5 stress_level          1.12    0.419
+ 6 overall               0.775   0.221
+ 7 physical_activity     1.01    0.934
+ 8 device_activity_yn    1.09    0.706
+ 9 nonday                1.76    0.046
+10 scale(bmi_bl)         1.00    0.983
+
+Behaviour composite at month 3, completers vs month-12 non-responders:
+# A tibble: 4 x 4
+# Groups:   trt [2]
+    trt miss_survey     n   mean
+  <int>       <dbl> <dbl>  <dbl>
+1     0           0   258  0.106
+2     0           1    21  0.115
+3     1           0   239  0.143
+4     1           1    34 -0.064
+
+==============================================================================
+8. Intervention arm: perceived value and component uptake
+==============================================================================
+# A tibble: 3 x 5
+# Groups:   comp [3]
+  comp       `3`   `6`   `9`  `12`
+  <chr>    <dbl> <dbl> <dbl> <dbl>
+1 coaching  61.5  48.4  42.6  42.7
+2 device    88.3  83.3  78.4  80.2
+3 premium   78.4  73.1  65.4  62.9
+
+Month-12 behaviour composite ~ month-3 helpfulness (intervention arm only):
+# A tibble: 5 x 5
+  term        estimate std.error statistic p.value
+  <chr>          <dbl>     <dbl>     <dbl>   <dbl>
+1 (Intercept)    0.022     0.147     0.149   0.882
+2 score0         0.612     0.053    11.5     0    
+3 device         0.038     0.039     0.966   0.335
+4 premium        0.023     0.034     0.673   0.502
+5 coaching      -0.021     0.024    -0.88    0.38 
+
+==============================================================================
+9. Free-text themes (share of non-empty responses mentioning term)
+==============================================================================
+# A tibble: 10 x 3
+   term        I     C
+   <chr>   <dbl> <dbl>
+ 1 covid     2.2   2.2
+ 2 work     14.9  10.1
+ 3 stress    6.4   5.4
+ 4 time      8.2   5.2
+ 5 injury   12.9  11  
+ 6 family    2     1.7
+ 7 weather   1.5   1.1
+ 8 device   33.7   8.2
+ 9 coach    25     1.1
+10 weight   18.2  25.8
+
+==============================================================================
+Done
+==============================================================================
+Outputs in /home/user/eda_v2_output 

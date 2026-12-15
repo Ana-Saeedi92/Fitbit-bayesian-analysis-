@@ -1,0 +1,281 @@
+domain,var,kind,arm,month,n,mean_z,se
+Overall health,improve_health_confidence,confidence,Intervention,0,300,-0.0647842646294131,0.04788370100011088
+Overall health,improve_health_confidence,confidence,Intervention,3,273,-0.2679726970307349,0.05143272939071671
+Overall health,improve_health_confidence,confidence,Intervention,6,245,-0.40880310797913494,0.06343411701131464
+Overall health,improve_health_confidence,confidence,Intervention,9,238,-0.4355134544293825,0.06638929551544677
+Overall health,improve_health_confidence,confidence,Intervention,12,248,-0.3835009210942338,0.062162794172276256
+Overall health,improve_health_confidence,confidence,Control,0,302,0.06435522976431757,0.04083171031640443
+Overall health,improve_health_confidence,confidence,Control,3,279,-0.48901868018869593,0.06478507570511856
+Overall health,improve_health_confidence,confidence,Control,6,271,-0.47015700654982606,0.06694808488404584
+Overall health,improve_health_confidence,confidence,Control,9,253,-0.5391336950945846,0.07249168009078209
+Overall health,improve_health_confidence,confidence,Control,12,265,-0.52783624966689,0.06520724929318077
+Overall health,improve_health_motivation,motivation,Intervention,0,300,-0.015426468950821124,0.04201387186897966
+Overall health,improve_health_motivation,motivation,Intervention,3,273,-0.32685796169279985,0.04995705681464412
+Overall health,improve_health_motivation,motivation,Intervention,6,246,-0.45935344482488527,0.06217662814046546
+Overall health,improve_health_motivation,motivation,Intervention,9,238,-0.5364567922344268,0.06723718863425333
+Overall health,improve_health_motivation,motivation,Intervention,12,248,-0.4583766218352403,0.06137128957948976
+Overall health,improve_health_motivation,motivation,Control,0,302,0.015324306904788594,0.034208222540457515
+Overall health,improve_health_motivation,motivation,Control,3,279,-0.6119006350411119,0.06793005988148666
+Overall health,improve_health_motivation,motivation,Control,6,271,-0.5695848553703775,0.06843892690972284
+Overall health,improve_health_motivation,motivation,Control,9,253,-0.6940052456437366,0.07133463399070397
+Overall health,improve_health_motivation,motivation,Control,12,265,-0.6169887155444074,0.0678415771646429
+Overall health,overall,status,Intervention,0,300,-0.10369260583146897,0.05949951078797013
+Overall health,overall,status,Intervention,3,273,0.0020351688334687905,0.05786289710758878
+Overall health,overall,status,Intervention,6,246,0.14535922221051725,0.059002635072207196
+Overall health,overall,status,Intervention,9,238,0.13816535080549167,0.05867201053321496
+Overall health,overall,status,Intervention,12,248,0.17384463237073958,0.05670821783353394
+Overall health,overall,status,Control,0,302,0.10300589983258508,0.0620853064859919
+Overall health,overall,status,Control,3,279,0.19525220130988835,0.06313252277772567
+Overall health,overall,status,Control,6,271,0.19040719185748567,0.060587544657720954
+Overall health,overall,status,Control,9,253,0.25707748604587527,0.06569422292207244
+Overall health,overall,status,Control,12,265,0.17823385719725687,0.06271605543313252
+Physical activity,exercise_days,behavior,Intervention,0,300,-0.06409648045319313,0.05822603877421443
+Physical activity,exercise_days,behavior,Intervention,3,273,0.44428459400165254,0.056156124017516705
+Physical activity,exercise_days,behavior,Intervention,6,246,0.36417549553171796,0.06401879108059308
+Physical activity,exercise_days,behavior,Intervention,9,238,0.37222202499389234,0.06058364915003578
+Physical activity,exercise_days,behavior,Intervention,12,248,0.3174423861777773,0.060986102408250586
+Physical activity,exercise_days,behavior,Control,0,301,0.06388353533540823,0.05732300503988378
+Physical activity,exercise_days,behavior,Control,3,279,0.4055541488645914,0.06205547418349713
+Physical activity,exercise_days,behavior,Control,6,271,0.294941896650586,0.06028453665589027
+Physical activity,exercise_days,behavior,Control,9,253,0.21921314769239697,0.06398384293904727
+Physical activity,exercise_days,behavior,Control,12,265,0.2191302851178815,0.06150085363291948
+Physical activity,exercise_intensity,behavior,Intervention,0,300,-0.0535248377915762,0.057826915382471616
+Physical activity,exercise_intensity,behavior,Intervention,3,273,0.23477582276380676,0.059532345331782116
+Physical activity,exercise_intensity,behavior,Intervention,6,246,0.17838045701430888,0.06451666129276122
+Physical activity,exercise_intensity,behavior,Intervention,9,238,0.2827215998103741,0.06297898159038655
+Physical activity,exercise_intensity,behavior,Intervention,12,248,0.18928998029146743,0.06311776827282545
+Physical activity,exercise_intensity,behavior,Control,0,302,0.053170368667128466,0.05871644417032834
+Physical activity,exercise_intensity,behavior,Control,3,279,0.22478922270126914,0.05669653972982595
+Physical activity,exercise_intensity,behavior,Control,6,271,0.2398272781575246,0.06325259783391042
+Physical activity,exercise_intensity,behavior,Control,9,253,0.21058952573734846,0.063194302052958215
+Physical activity,exercise_intensity,behavior,Control,12,265,0.11092372817926369,0.060428519325565706
+Physical activity,physical_activity,behavior,Intervention,0,300,-0.041442218561798326,0.056231757121832454
+Physical activity,physical_activity,behavior,Intervention,3,273,0.38415008768708475,0.05547288794437765
+Physical activity,physical_activity,behavior,Intervention,6,246,0.27182347878129204,0.06005614966201892
+Physical activity,physical_activity,behavior,Intervention,9,238,0.3861420387965733,0.0634045524977284
+Physical activity,physical_activity,behavior,Intervention,12,248,0.3649245466561502,0.05745640218326619
+Physical activity,physical_activity,behavior,Control,0,302,0.0411677667832431,0.06154919015836806
+Physical activity,physical_activity,behavior,Control,3,279,0.32516263225126285,0.057871077452003594
+Physical activity,physical_activity,behavior,Control,6,271,0.2861343325032923,0.06346803558530481
+Physical activity,physical_activity,behavior,Control,9,253,0.24045246677998117,0.06517731405164177
+Physical activity,physical_activity,behavior,Control,12,265,0.16461452503152912,0.06451641828529377
+Physical activity,physical_activity_confidence,confidence,Intervention,0,300,-0.020098961588109306,0.03897709224875665
+Physical activity,physical_activity_confidence,confidence,Intervention,3,273,-0.3867590138538143,0.0499545153206527
+Physical activity,physical_activity_confidence,confidence,Intervention,6,246,-0.48957796610495247,0.06227579755099527
+Physical activity,physical_activity_confidence,confidence,Intervention,9,237,-0.5417646416745634,0.06533806726793372
+Physical activity,physical_activity_confidence,confidence,Intervention,12,248,-0.46432728622188346,0.06265083361519536
+Physical activity,physical_activity_confidence,confidence,Control,0,302,0.019965855882228278,0.036287987897191
+Physical activity,physical_activity_confidence,confidence,Control,3,279,-0.6495236216692606,0.06041355139258683
+Physical activity,physical_activity_confidence,confidence,Control,6,271,-0.6799957063838493,0.06771775255388457
+Physical activity,physical_activity_confidence,confidence,Control,9,253,-0.7734598461557837,0.0723798441240729
+Physical activity,physical_activity_confidence,confidence,Control,12,265,-0.7594613906116071,0.07208039290287627
+Physical activity,physical_activity_motivation,motivation,Intervention,0,300,-0.0026789992019741033,0.034161309370129775
+Physical activity,physical_activity_motivation,motivation,Intervention,3,273,-0.42679334202054675,0.05489928213035331
+Physical activity,physical_activity_motivation,motivation,Intervention,6,245,-0.5380923361759025,0.058305940811404104
+Physical activity,physical_activity_motivation,motivation,Intervention,9,237,-0.6440224770380986,0.06581248076798193
+Physical activity,physical_activity_motivation,motivation,Intervention,12,248,-0.5580784867447218,0.061461610737473776
+Physical activity,physical_activity_motivation,motivation,Control,0,302,0.0026612574854051664,0.029827259119467993
+Physical activity,physical_activity_motivation,motivation,Control,3,279,-0.7136796261173519,0.061697404695119966
+Physical activity,physical_activity_motivation,motivation,Control,6,271,-0.718700678279828,0.06412999703380853
+Physical activity,physical_activity_motivation,motivation,Control,9,253,-0.898017244139282,0.07199586464469304
+Physical activity,physical_activity_motivation,motivation,Control,12,265,-0.857112088227399,0.07584567456835752
+Nutrition,eating_habits,behavior,Intervention,0,300,-0.1145787189849571,0.057321979436279064
+Nutrition,eating_habits,behavior,Intervention,3,273,0.1808882086115558,0.05840520259976723
+Nutrition,eating_habits,behavior,Intervention,6,246,0.18752243338828206,0.05940397083824626
+Nutrition,eating_habits,behavior,Intervention,9,238,0.2549092857698241,0.059877746101895245
+Nutrition,eating_habits,behavior,Intervention,12,248,0.2575525232764618,0.05471331085061949
+Nutrition,eating_habits,behavior,Control,0,302,0.1138199195214808,0.05877723777699666
+Nutrition,eating_habits,behavior,Control,3,279,0.3140093654054157,0.06078756013996305
+Nutrition,eating_habits,behavior,Control,6,271,0.24407073651609484,0.06536937592401278
+Nutrition,eating_habits,behavior,Control,9,253,0.2587957851866985,0.06570082906620973
+Nutrition,eating_habits,behavior,Control,12,265,0.2751743624099735,0.06539802370855868
+Nutrition,eating_habits_confidence,confidence,Intervention,0,300,-0.026296657725433964,0.0430596083483875
+Nutrition,eating_habits_confidence,confidence,Intervention,3,273,-0.37755747788913874,0.05439056572177578
+Nutrition,eating_habits_confidence,confidence,Intervention,6,246,-0.45886785292703336,0.06326658103172147
+Nutrition,eating_habits_confidence,confidence,Intervention,9,238,-0.5051031642230911,0.06748129793580082
+Nutrition,eating_habits_confidence,confidence,Intervention,12,248,-0.386956257799433,0.062371989229243835
+Nutrition,eating_habits_confidence,confidence,Control,0,302,0.026122507674271874,0.04082271801317824
+Nutrition,eating_habits_confidence,confidence,Control,3,279,-0.5547499797638338,0.06213741436505565
+Nutrition,eating_habits_confidence,confidence,Control,6,271,-0.5897845576313434,0.06697383026262581
+Nutrition,eating_habits_confidence,confidence,Control,9,253,-0.6215957312966801,0.07097651693090308
+Nutrition,eating_habits_confidence,confidence,Control,12,265,-0.5884530669811371,0.0668485668369821
+Nutrition,eating_habits_drinks,behavior,Intervention,0,300,0.015314646521383767,0.06307000407985827
+Nutrition,eating_habits_drinks,behavior,Intervention,3,273,0.18305623087513198,0.05815605828790071
+Nutrition,eating_habits_drinks,behavior,Intervention,6,245,0.24458892262980067,0.06112072084097803
+Nutrition,eating_habits_drinks,behavior,Intervention,9,238,0.24773692902238625,0.060246890235801244
+Nutrition,eating_habits_drinks,behavior,Intervention,12,248,0.24726927102688329,0.057408021259488844
+Nutrition,eating_habits_drinks,behavior,Control,0,302,-0.015213225021242383,0.06098446386578293
+Nutrition,eating_habits_drinks,behavior,Control,3,279,0.1743042313285229,0.059713263254378215
+Nutrition,eating_habits_drinks,behavior,Control,6,271,0.218314165836684,0.0598735505993329
+Nutrition,eating_habits_drinks,behavior,Control,9,253,0.11339819564542716,0.06496196964359191
+Nutrition,eating_habits_drinks,behavior,Control,12,265,0.18145373186052727,0.06170330654376214
+Nutrition,eating_habits_fruits,behavior,Intervention,0,300,-0.11348136127862173,0.05395460815438431
+Nutrition,eating_habits_fruits,behavior,Intervention,3,273,0.2876619919536616,0.059324273292564796
+Nutrition,eating_habits_fruits,behavior,Intervention,6,246,0.23714141901179342,0.06269275087965827
+Nutrition,eating_habits_fruits,behavior,Intervention,9,238,0.2971406417567994,0.06346199116332696
+Nutrition,eating_habits_fruits,behavior,Intervention,12,248,0.3098242426517312,0.06064733730781038
+Nutrition,eating_habits_fruits,behavior,Control,0,302,0.11272982908472345,0.05369912900606709
+Nutrition,eating_habits_fruits,behavior,Control,3,279,0.3227246572371747,0.059811757528450214
+Nutrition,eating_habits_fruits,behavior,Control,6,271,0.3248191894945899,0.06384168009913306
+Nutrition,eating_habits_fruits,behavior,Control,9,253,0.27153091714316174,0.06645676192685267
+Nutrition,eating_habits_fruits,behavior,Control,12,265,0.3310003948957611,0.06457061271510683
+Nutrition,eating_habits_grains,behavior,Intervention,0,300,-0.03941379386359411,0.05389101269624962
+Nutrition,eating_habits_grains,behavior,Intervention,3,273,-0.0407686632816567,0.05788724284664056
+Nutrition,eating_habits_grains,behavior,Intervention,6,246,-0.0518182842978684,0.06446966911152677
+Nutrition,eating_habits_grains,behavior,Intervention,9,238,0.08886544188407493,0.062365127224335265
+Nutrition,eating_habits_grains,behavior,Intervention,12,248,0.018131279917889022,0.061464148317254746
+Nutrition,eating_habits_grains,behavior,Control,0,301,0.03928285102683812,0.05878587724469774
+Nutrition,eating_habits_grains,behavior,Control,3,279,-0.03676232898093398,0.06124101082832248
+Nutrition,eating_habits_grains,behavior,Control,6,271,-0.0023348675201947475,0.06583122758922744
+Nutrition,eating_habits_grains,behavior,Control,9,253,-0.03112927611757501,0.06525489859704559
+Nutrition,eating_habits_grains,behavior,Control,12,265,0.029211620339972554,0.06166158227915164
+Nutrition,eating_habits_motivation,motivation,Intervention,0,300,-9.856365821833332e-4,0.037989958575117944
+Nutrition,eating_habits_motivation,motivation,Intervention,3,273,-0.46954631623444926,0.0588644069914907
+Nutrition,eating_habits_motivation,motivation,Intervention,6,246,-0.5233857128730078,0.06187341687782535
+Nutrition,eating_habits_motivation,motivation,Intervention,9,238,-0.6496021493848914,0.0684243769363601
+Nutrition,eating_habits_motivation,motivation,Intervention,12,248,-0.4420129645771391,0.06069526307866654
+Nutrition,eating_habits_motivation,motivation,Control,0,302,9.791091875988739e-4,0.0335185710714379
+Nutrition,eating_habits_motivation,motivation,Control,3,279,-0.7100675491029059,0.06617978504437551
+Nutrition,eating_habits_motivation,motivation,Control,6,271,-0.625721624820729,0.06256437383020703
+Nutrition,eating_habits_motivation,motivation,Control,9,253,-0.7645663481127505,0.06973141009831466
+Nutrition,eating_habits_motivation,motivation,Control,12,265,-0.711889969169228,0.06835854028068314
+Sleep,sleep_enough,behavior,Intervention,0,300,0.011167720476033989,0.0549674395313837
+Sleep,sleep_enough,behavior,Intervention,3,273,0.04468140401778159,0.060220109910228165
+Sleep,sleep_enough,behavior,Intervention,6,245,0.029353476016872094,0.06314590112876146
+Sleep,sleep_enough,behavior,Intervention,9,237,0.009418052806294666,0.06423904038704097
+Sleep,sleep_enough,behavior,Intervention,12,248,0.1112068008202132,0.0640215907216067
+Sleep,sleep_enough,behavior,Control,0,302,-0.011093762062285241,0.05790162186167652
+Sleep,sleep_enough,behavior,Control,3,279,-0.0473030427787115,0.060393453569549956
+Sleep,sleep_enough,behavior,Control,6,271,0.02415773569575288,0.061491221341001406
+Sleep,sleep_enough,behavior,Control,9,253,0.006180924832678898,0.06457766585695421
+Sleep,sleep_enough,behavior,Control,12,265,0.007338961556825217,0.06295836134243638
+Sleep,sleep_habits,behavior,Intervention,0,300,0.017568421072309662,0.057004708448556415
+Sleep,sleep_habits,behavior,Intervention,3,273,0.19229089412757386,0.060373776046570155
+Sleep,sleep_habits,behavior,Intervention,6,246,0.19454818297418802,0.061410526674329224
+Sleep,sleep_habits,behavior,Intervention,9,237,0.31511387526059864,0.06152495132083647
+Sleep,sleep_habits,behavior,Intervention,12,248,0.3649557660023578,0.05530753444937357
+Sleep,sleep_habits,behavior,Control,0,302,-0.01745207391289011,0.05830530658122281
+Sleep,sleep_habits,behavior,Control,3,279,0.19396693428985895,0.061224785899316056
+Sleep,sleep_habits,behavior,Control,6,271,0.18353748833997538,0.06198072208476056
+Sleep,sleep_habits,behavior,Control,9,253,0.1721138216995904,0.06386713139981695
+Sleep,sleep_habits,behavior,Control,12,265,0.22673707709495242,0.06660191165639856
+Sleep,sleep_habits_confidence,confidence,Intervention,0,300,-0.012450186747383062,0.043633442936137294
+Sleep,sleep_habits_confidence,confidence,Intervention,3,273,-0.4773624011412172,0.05561799159746092
+Sleep,sleep_habits_confidence,confidence,Intervention,6,246,-0.6048929849514313,0.06436663266911913
+Sleep,sleep_habits_confidence,confidence,Intervention,9,237,-0.5438117109799108,0.06205801842642958
+Sleep,sleep_habits_confidence,confidence,Intervention,12,248,-0.5532879982107133,0.06553700618098188
+Sleep,sleep_habits_confidence,confidence,Control,0,302,0.01236773517952004,0.045486713696184976
+Sleep,sleep_habits_confidence,confidence,Control,3,279,-0.6967401861180373,0.06019003160730276
+Sleep,sleep_habits_confidence,confidence,Control,6,271,-0.7439896579599391,0.0627360548903092
+Sleep,sleep_habits_confidence,confidence,Control,9,253,-0.7330430719461151,0.06880581176136377
+Sleep,sleep_habits_confidence,confidence,Control,12,265,-0.7171958084232837,0.06301468529112086
+Sleep,sleep_habits_motivation,motivation,Intervention,0,300,-0.06813961312596468,0.04456224409110535
+Sleep,sleep_habits_motivation,motivation,Intervention,3,273,-0.5568333300260278,0.06351730164492386
+Sleep,sleep_habits_motivation,motivation,Intervention,6,246,-0.6103348286833514,0.064032621099317
+Sleep,sleep_habits_motivation,motivation,Intervention,9,237,-0.5980320558470558,0.06264225103266134
+Sleep,sleep_habits_motivation,motivation,Intervention,12,248,-0.5885340937121483,0.06355064366575183
+Sleep,sleep_habits_motivation,motivation,Control,0,302,0.0676883574098991,0.037222757170927004
+Sleep,sleep_habits_motivation,motivation,Control,3,279,-0.6792125130851236,0.05895439805949413
+Sleep,sleep_habits_motivation,motivation,Control,6,271,-0.7241159986446215,0.06189948510476874
+Sleep,sleep_habits_motivation,motivation,Control,9,253,-0.744325470956558,0.0679919357301844
+Sleep,sleep_habits_motivation,motivation,Control,12,265,-0.758523697883581,0.06484965575122904
+Sleep,sleep_quality,behavior,Intervention,0,300,0.008940326189624183,0.05913547370050241
+Sleep,sleep_quality,behavior,Intervention,3,273,0.04468985496525679,0.05917007479468787
+Sleep,sleep_quality,behavior,Intervention,6,245,0.17012425985588192,0.06302783531752054
+Sleep,sleep_quality,behavior,Intervention,9,237,0.15557787587436214,0.06524405365583726
+Sleep,sleep_quality,behavior,Intervention,12,248,0.21644636372692036,0.06311186274929524
+Sleep,sleep_quality,behavior,Control,0,302,-0.008881118731414214,0.05729912582089291
+Sleep,sleep_quality,behavior,Control,3,279,0.07523523503033629,0.05697256699973829
+Sleep,sleep_quality,behavior,Control,6,271,0.05971270660884345,0.06335249773508955
+Sleep,sleep_quality,behavior,Control,9,253,0.06354352934669982,0.06076813070599242
+Sleep,sleep_quality,behavior,Control,12,265,0.12179143634837591,0.06401822346426722
+Sleep,sleep_rested,behavior,Intervention,0,300,-0.022027801903916466,0.05656938347526424
+Sleep,sleep_rested,behavior,Intervention,3,273,-0.01248000644041586,0.0594316060815713
+Sleep,sleep_rested,behavior,Intervention,6,245,0.12875384742696902,0.06015774418509209
+Sleep,sleep_rested,behavior,Intervention,9,237,0.07773504630520216,0.06377054005378227
+Sleep,sleep_rested,behavior,Intervention,12,248,0.194091277530969,0.06057546575920911
+Sleep,sleep_rested,behavior,Control,0,302,0.021881922421109392,0.05741287438316893
+Sleep,sleep_rested,behavior,Control,3,279,-0.07549851459003667,0.060549290810215456
+Sleep,sleep_rested,behavior,Control,6,271,0.02392610172299359,0.06407373203888334
+Sleep,sleep_rested,behavior,Control,9,253,0.02310375177651027,0.06703337176187743
+Sleep,sleep_rested,behavior,Control,12,265,0.07017045368722423,0.06200397303384634
+Sleep,sleep_wake,behavior,Intervention,0,300,0.02130217263717727,0.056949730388268366
+Sleep,sleep_wake,behavior,Intervention,3,273,0.0191860539642409,0.060239960570678076
+Sleep,sleep_wake,behavior,Intervention,6,246,0.14671812362357342,0.0633675239913074
+Sleep,sleep_wake,behavior,Intervention,9,237,0.14957023904663566,0.06514295421549883
+Sleep,sleep_wake,behavior,Intervention,12,247,0.17556210667980893,0.06537028106299815
+Sleep,sleep_wake,behavior,Control,0,302,-0.021161098646202373,0.05660300684294114
+Sleep,sleep_wake,behavior,Control,3,279,-0.09067869492273443,0.0578826590835576
+Sleep,sleep_wake,behavior,Control,6,271,0.1356285071199845,0.059614414201188806
+Sleep,sleep_wake,behavior,Control,9,253,-0.017186501796410906,0.06399658259598807
+Sleep,sleep_wake,behavior,Control,12,265,0.10958241359294031,0.06330413626205421
+Mindfulness/stress,mindful_resilience,behavior,Intervention,0,300,-0.030414798563821243,0.05489807806963067
+Mindfulness/stress,mindful_resilience,behavior,Intervention,3,273,-0.20469851427785107,0.060029202845761076
+Mindfulness/stress,mindful_resilience,behavior,Intervention,6,245,-0.17830293178178894,0.06167003597321405
+Mindfulness/stress,mindful_resilience,behavior,Intervention,9,237,-0.16588509853171948,0.0630922165122006
+Mindfulness/stress,mindful_resilience,behavior,Intervention,12,248,-0.05329153596609555,0.06843704922279019
+Mindfulness/stress,mindful_resilience,behavior,Control,0,302,0.030213376056775678,0.053939097639057604
+Mindfulness/stress,mindful_resilience,behavior,Control,3,279,-0.04843889469894646,0.06299606530220625
+Mindfulness/stress,mindful_resilience,behavior,Control,6,271,-0.09655090152685376,0.06068583372629256
+Mindfulness/stress,mindful_resilience,behavior,Control,9,253,-0.10431414072927075,0.06562319169381568
+Mindfulness/stress,mindful_resilience,behavior,Control,12,265,-0.0484179668659884,0.06180945965359236
+Mindfulness/stress,mindful_skills,behavior,Intervention,0,300,-0.06669249237376776,0.05255472549976268
+Mindfulness/stress,mindful_skills,behavior,Intervention,3,273,0.07766211891096272,0.05830539189006116
+Mindfulness/stress,mindful_skills,behavior,Intervention,6,246,0.06755828790812389,0.059640998718281185
+Mindfulness/stress,mindful_skills,behavior,Intervention,9,237,0.10661539715937096,0.06515613449232878
+Mindfulness/stress,mindful_skills,behavior,Intervention,12,248,0.27312865795890606,0.06363010822160178
+Mindfulness/stress,mindful_skills,behavior,Control,0,302,0.06625082023884174,0.05793659607441044
+Mindfulness/stress,mindful_skills,behavior,Control,3,279,0.06858939989185578,0.062027055613599176
+Mindfulness/stress,mindful_skills,behavior,Control,6,271,0.058587143639852735,0.06274615128103976
+Mindfulness/stress,mindful_skills,behavior,Control,9,253,0.043367552098203865,0.06641247179983671
+Mindfulness/stress,mindful_skills,behavior,Control,12,265,0.15148897233043224,0.06352668254732605
+Mindfulness/stress,mindfulness_confidence,confidence,Intervention,0,300,0.02176671854703861,0.04109423459787925
+Mindfulness/stress,mindfulness_confidence,confidence,Intervention,3,273,-0.5408164640908159,0.054159523625991544
+Mindfulness/stress,mindfulness_confidence,confidence,Intervention,6,246,-0.6974636943221455,0.06174944541705224
+Mindfulness/stress,mindfulness_confidence,confidence,Intervention,9,237,-0.6751807303047769,0.06264865927947716
+Mindfulness/stress,mindfulness_confidence,confidence,Intervention,12,248,-0.6482210281041201,0.0674217200641158
+Mindfulness/stress,mindfulness_confidence,confidence,Control,0,302,-0.021622568093084202,0.04342122756071411
+Mindfulness/stress,mindfulness_confidence,confidence,Control,3,279,-0.724077505255009,0.06133113036862264
+Mindfulness/stress,mindfulness_confidence,confidence,Control,6,271,-0.7048711533905205,0.06257391582944256
+Mindfulness/stress,mindfulness_confidence,confidence,Control,9,253,-0.805215567467483,0.06716411576411223
+Mindfulness/stress,mindfulness_confidence,confidence,Control,12,265,-0.8023340857468114,0.0651209218223492
+Mindfulness/stress,mindfulness_motivation,motivation,Intervention,0,300,0.015093056567811588,0.037675918301375774
+Mindfulness/stress,mindfulness_motivation,motivation,Intervention,3,273,-0.5841856834665211,0.05837178187479816
+Mindfulness/stress,mindfulness_motivation,motivation,Intervention,6,246,-0.6920127258557452,0.06353143624624767
+Mindfulness/stress,mindfulness_motivation,motivation,Intervention,9,237,-0.6918437383269858,0.06329673778267102
+Mindfulness/stress,mindfulness_motivation,motivation,Intervention,12,248,-0.6611497884796181,0.06674869591471325
+Mindfulness/stress,mindfulness_motivation,motivation,Control,0,302,-0.014993102550806445,0.037901478543215905
+Mindfulness/stress,mindfulness_motivation,motivation,Control,3,279,-0.7749359358911381,0.06271501944292478
+Mindfulness/stress,mindfulness_motivation,motivation,Control,6,271,-0.7570550487485974,0.06245574079607033
+Mindfulness/stress,mindfulness_motivation,motivation,Control,9,253,-0.7830003759421112,0.06523662353832846
+Mindfulness/stress,mindfulness_motivation,motivation,Control,12,265,-0.8162602218281,0.06619777474710739
+Mindfulness/stress,stress_level,status,Intervention,0,300,0.02460532691045913,0.053136251428866514
+Mindfulness/stress,stress_level,status,Intervention,3,273,-0.06138674666446903,0.05924507011911488
+Mindfulness/stress,stress_level,status,Intervention,6,246,0.019587573929396633,0.06031640369883728
+Mindfulness/stress,stress_level,status,Intervention,9,237,0.023351476775013133,0.06280557952167856
+Mindfulness/stress,stress_level,status,Intervention,12,248,0.029029582227094872,0.06397701131233345
+Mindfulness/stress,stress_level,status,Control,0,302,-0.02444237772562195,0.052500502441073044
+Mindfulness/stress,stress_level,status,Control,3,279,-0.06314240353614987,0.06147450909907767
+Mindfulness/stress,stress_level,status,Control,6,271,-0.05375514594550207,0.06461681888766795
+Mindfulness/stress,stress_level,status,Control,9,253,-0.01578130413211106,0.06971730606626371
+Mindfulness/stress,stress_level,status,Control,12,265,-0.008604413469445054,0.06615148095912976
+Substance use,smoking,behavior,Intervention,0,300,0.03845979398543805,0.052908623573327686
+Substance use,smoking,behavior,Intervention,3,273,-5.398623524064647e-4,0.060358861837601134
+Substance use,smoking,behavior,Intervention,6,246,0.025505204307594228,0.06028732552321993
+Substance use,smoking,behavior,Intervention,9,237,0.04823909298275168,0.05603704304343805
+Substance use,smoking,behavior,Intervention,12,248,0.07827568737029197,0.04919778865803625
+Substance use,smoking,behavior,Control,0,302,-0.03820509336301789,0.05954213963993359
+Substance use,smoking,behavior,Control,3,279,-0.07342708489881326,0.0666479307261582
+Substance use,smoking,behavior,Control,6,270,-0.10371355636786814,0.07070364294689051
+Substance use,smoking,behavior,Control,9,253,-0.07614619780879617,0.06715290639627677
+Substance use,smoking,behavior,Control,12,265,-0.021213534624938597,0.06342358416954325
+Substance use,week_drinks,behavior,Intervention,0,300,0.014490802887516117,0.05691034363898982
+Substance use,week_drinks,behavior,Intervention,3,273,0.04015470818315337,0.05900643558734368
+Substance use,week_drinks,behavior,Intervention,6,246,0.013862552695110362,0.062141948013941004
+Substance use,week_drinks,behavior,Intervention,9,237,0.043618284381838596,0.06473315126050438
+Substance use,week_drinks,behavior,Intervention,12,248,0.12410188417168456,0.05647929658331102
+Substance use,week_drinks,behavior,Control,0,302,-0.014394837305479573,0.05568517956219946
+Substance use,week_drinks,behavior,Control,3,279,-0.021884658073496613,0.0620709530164277
+Substance use,week_drinks,behavior,Control,6,271,-0.0605344796220655,0.06454442115771261
+Substance use,week_drinks,behavior,Control,9,253,-0.05589473974888823,0.06652605038222141
+Substance use,week_drinks,behavior,Control,12,265,-0.021797560427291716,0.06403443509499485

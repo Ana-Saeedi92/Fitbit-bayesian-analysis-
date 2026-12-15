@@ -1,0 +1,44 @@
+Randomised: 603 | by arm:
+
+  1   2 
+300 303 
+
+Analysis rows: 29001 | persons: 574 | items: 14 
+Randomised participants with NO usable follow-up (excluded from these models): 29 
+
+ 1  2 
+15 14 
+
+Category counts at follow-up by item (sparse categories can destabilise thresholds):
+# A tibble: 14 x 7
+   item                   `1`   `2`   `3`   `4`   `5`   `6`
+   <fct>                <int> <int> <int> <int> <int> <int>
+ 1 physical_activity      158   659   988   268     0     0
+ 2 exercise_days          175   721   754   419     0     0
+ 3 exercise_intensity     586   904   583     0     0     0
+ 4 eating_habits           64   581  1235   193     0     0
+ 5 eating_habits_fruits    37   281   568   589   352   246
+ 6 eating_habits_grains   220   827   717   305     0     0
+ 7 eating_habits_drinks   256   578  1238     0     0     0
+ 8 sleep_quality          164   780  1012   115     0     0
+ 9 sleep_habits           142   669  1064   197     0     0
+10 sleep_rested           122   392   294  1051   212     0
+11 sleep_enough           141   460   297   936   237     0
+12 sleep_wake             351   690   331   456   243     0
+13 mindful_skills         126   648  1109   189     0     0
+14 mindful_resilience      30   324  1269   448     0     0
+
+Observations per person-wave (should be 14 when the survey is complete):
+
+   7   11   12   13   14 
+   1    1    4    3 2064 
+
+Missing person covariates:
+  subject_id          trt          age       gender        age40       female 
+           0            0            0            0            0            0 
+   stress_bl   overall_bl shift_nonday  wearable_bl  health_need       bmi_bl 
+           1            1           60            1            1           15 
+  race_white 
+           0 
+
+Saved analysis files to aim1_output 
